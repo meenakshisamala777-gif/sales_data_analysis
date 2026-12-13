@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Sales Data Analysis Dashboard
 
@@ -28,3 +29,7 @@ pip install -r requirements.txt
 Run the dashboard:
 
 streamlit run app.py
+=======
+# sales_data_analysis
+Interactive Sales Data Analysis Dashboard using Python and Streamlit.
+>>>>>>> 1a7bf716e1d41d19fe3d1e0aae63f7f56f97f275
