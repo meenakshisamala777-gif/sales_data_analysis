@@ -92,3 +92,6 @@ Interested in Data Science, Data Analytics, and Artificial Intelligence.
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository and live dashboard!
+## 📸 Dashboard Preview
+
+![Sales Dashboard](dashboard.png)
